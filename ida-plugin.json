@@ -1,0 +1,11 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "PatternGenPro",
+    "entryPoint": "PatternGenPro",
+    "categories": ["vulnerability-research-and-exploit-development"],
+    "idaVersions": ">=9.4",
+    "description": "Generate IDA binary signatures from selected code bytes.",
+    "version": "1.0.0"
+  }
+}
